@@ -1,28 +1,13 @@
 #include "NguoiDung.h"
-#include <iostream>
 
-using namespace std;
-
-//ham toa mac dinh 
-NguoiDung::NguoiDung()
-{
-	maNguoiDung = "";
-	tenNguoiDung = "";
-	soDienThoai = "";
-}
-
-//ham tao co tham so
-NguoiDung::NguoiDung(string ma, string ten, string sdt)
-{
-	maNguoiDung = ma;
-	tenNguoiDung = ten;
-	soDienThoai = sdt;
-}
-
-//hamn huy 
-NguoiDung::~NguoiDung()
+NguoiDung::NguoiDung() : manguoidung(""), tennguoidung(""), sodienthoai("")
 {
 }
+
+NguoiDung::NguoiDung(string ma, string ten, tring sdt)
+: manguoidung(ma), tennguoidung(ten), sodienthoai(sdt){}
+
+NguoiDung::~NguoiDung{}
 
 //nhap thong tin
 void NguoiDung::nhapthongtin()
