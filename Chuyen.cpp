@@ -2,7 +2,6 @@
 #include <iostream>
 #include <iomanip>
 
-
 Chuyen::Chuyen(string maGD, Vi* nguon, Vi* dich, double tien, string tg, bool loi)
     : GiaoDich(maGD, tien, tg),
       vinguon(nguon), vidich(dich),
@@ -16,7 +15,7 @@ bool Chuyen::thucHien() {
         sotien > vinguon->getSoDu() || !vinguon->kiemTraHanMuc(sotien)) {
         return false;
     }
-    // Lưu trạng thái cũ để khôi phục nếu lỗi giữa chừng (Rollback)
+    
     sodunguoncu = vinguon->getSoDu();
     dagiaodichnguoncu = vinguon->getDaGiaoDichHomNay();
     sodudichcu = viDich->getSoDu();
@@ -28,7 +27,6 @@ bool Chuyen::thucHien() {
         vidich->khoiPhucSoDu(sodudichcu, dagiaodichdichcu);
         return false;
     }
-
     dathuchien = true;
     return true;
 }
@@ -46,4 +44,3 @@ string Chuyen::getMoTa() const {
            (vinguon ? vinguon->getMaVi() : "N/A") + " -> " +
            (vidich ? vidich->getMaVi() : "N/A");
 }
-   
