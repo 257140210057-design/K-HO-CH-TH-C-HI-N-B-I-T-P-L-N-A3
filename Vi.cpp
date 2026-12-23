@@ -1,7 +1,6 @@
 #include "Vi.h"
 #include <iomanip>
 
-// --- Cài đặt lớp Vi ---
 Vi::Vi(string ma, string ten, double du)
     : maVi(ma), tenChuVi(ten), soDu(du >= 0 ? du : 0.0), daGiaoDichHomNay(0.0) {}
 
@@ -53,17 +52,14 @@ void Vi::hienThiThongTin() const {
     cout << "----------------------------------------\n";
 }
 
-// --- Cài đặt ViCaNhan ---
 ViCaNhan::ViCaNhan(string ma, string ten, double du) : Vi(ma, ten, du) {}
 double ViCaNhan::getHanMucNgay() const { return HAN_MUC; }
 string ViCaNhan::getLoaiVi() const { return "Vi Ca Nhan"; }
 
-// --- Cài đặt ViDoanhNghiep ---
 ViDoanhNghiep::ViDoanhNghiep(string ma, string ten, double du) : Vi(ma, ten, du) {}
 double ViDoanhNghiep::getHanMucNgay() const { return HAN_MUC; }
 string ViDoanhNghiep::getLoaiVi() const { return "Vi Doanh Nghiep"; }
 
-// --- Cài đặt ViDoanhNghiepLon ---
 ViDoanhNghiepLon::ViDoanhNghiepLon(string ma, string ten, double du) : Vi(ma, ten, du) {}
 double ViDoanhNghiepLon::getHanMucNgay() const { return HAN_MUC; }
 string ViDoanhNghiepLon::getLoaiVi() const { return "Vi Doanh Nghiep Lon"; }
