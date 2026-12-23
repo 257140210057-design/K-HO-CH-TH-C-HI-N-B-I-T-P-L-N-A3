@@ -18,7 +18,7 @@ bool Chuyen::thucHien() {
     
     sodunguoncu = vinguon->getSoDu();
     dagiaodichnguoncu = vinguon->getDaGiaoDichHomNay();
-    sodudichcu = viDich->getSoDu();
+    sodudichcu = vidich->getSoDu();
     dagiaodichdichcu = vidich->getDaGiaoDichHomNay();
  if (!vinguon->truTien(sotien, true)) return false;
 
