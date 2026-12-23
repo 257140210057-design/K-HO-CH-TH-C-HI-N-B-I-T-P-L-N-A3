@@ -9,8 +9,8 @@ using namespace std;
 
 class LichSu {
 private:
-    stack<GiaoDich*> nganXepHoanTac; 
-    vector<GiaoDich*> danhSachTatCa; 
+    stack<GiaoDich*> nganxephoantac; 
+    vector<GiaoDich*> danhsachtatca; 
 
 public:
     ~LichSu();
@@ -19,7 +19,7 @@ public:
     bool hoanTacGanNhat();
     void hienThiLichSu() const;
     bool rong() const;
-    size_t soLuongGiaoDich() const;
+    size_t soluonggiaodich() const;
 };
 
 #endif
