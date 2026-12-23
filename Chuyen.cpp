@@ -4,11 +4,11 @@
 
 
 Chuyen::Chuyen(string maGD, Vi* nguon, Vi* dich, double tien, string tg, bool loi)
-    : GiaoDich(ma, tien, tg),
+    : GiaoDich(maGD, tien, tg),
       vinguon(nguon), vidich(dich),
       sodunguoncu(0), dagiaodichnguoncu(0),
       sodudichcu(0), dagiaodichdichcu(0),
-      dathuchien(false), giagaploi(gialaploi) {}
+      dathuchien(false), gialaploi(loi) {}
 
 bool Chuyen::thucHien() {
    if (dathuchien || vinguon == nullptr || vidich == nullptr ||
