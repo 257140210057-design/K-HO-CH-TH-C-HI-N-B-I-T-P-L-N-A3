@@ -9,7 +9,8 @@ HeThongVi::HeThongVi() {
 }
 
 // Ham huy
-HeThongVi::~HeThongVi() {
+HeThongVi::~HeThongVi() 
+{
     for (Vi* vi : danhSachVi) {
         delete vi;
     }
@@ -18,7 +19,8 @@ HeThongVi::~HeThongVi() {
 }
 
 // Them vi vao danh sach
-bool HeThongVi::themVi(Vi* vi) {
+bool HeThongVi::themVi(Vi* vi) 
+{
     if (vi == nullptr) {
         cout << "Vi khong hop le!\n";
         return false;
@@ -36,7 +38,8 @@ bool HeThongVi::themVi(Vi* vi) {
 }
 
 // Tim vi theo ma
-Vi* HeThongVi::timViTheoMa(string ma) {
+Vi* HeThongVi::timViTheoMa(string ma) 
+{
     for (Vi* vi : danhSachVi) {
         if (vi->getMaVi() == ma) {
             return vi;
@@ -47,8 +50,10 @@ Vi* HeThongVi::timViTheoMa(string ma) {
 }
 
 // Xoa vi theo ma
-bool HeThongVi::xoaViTheoMa(string ma) {
-    for (size_t i = 0; i < danhSachVi.size(); i++) {
+bool HeThongVi::xoaViTheoMa(string ma) 
+{
+    for (size_t i = 0; i < danhSachVi.size(); i++) 
+    {
         if (danhSachVi[i]->getMaVi() == ma) {
             delete danhSachVi[i];
 
@@ -64,21 +69,22 @@ bool HeThongVi::xoaViTheoMa(string ma) {
 }
 
 // Hien thi danh sach vi
-void HeThongVi::hienThiDanhSachVi() const {
+void HeThongVi::hienThiDanhSachVi() const 
+{
     if (danhSachVi.empty()) {
         cout << "Danh sach vi dang trong!\n";
         return;
     }
 
     cout << "\n===== DANH SACH VI =====\n";
-
     for (Vi* vi : danhSachVi) {
         vi->hienThiThongTin();
     }
 }
 
 // Dem so luong vi
-int HeThongVi::soLuongVi() const {
+int HeThongVi::soLuongVi() const 
+{
     return static_cast<int>(danhSachVi.size());
 }
 
